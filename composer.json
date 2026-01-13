@@ -1,0 +1,14 @@
+{
+    "name": "adspy/app",
+    "description": "AdSpy Platform",
+    "type": "project",
+    "require": {
+        "stripe/stripe-php": "10.0"
+    },
+    "authors": [
+        {
+            "name": "AdSpy Team",
+            "email": "admin@adspy.com"
+        }
+    ]
+}
